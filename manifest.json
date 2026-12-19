@@ -1,0 +1,25 @@
+{
+  "name": "Gangster Disc Golf \u2014 Lake Wazee",
+  "short_name": "Gangster DG",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2430",
+  "theme_color": "#0e4a5c",
+  "description": "18-hole 3D disc golf inspired by Lake Wazee in Black River Falls, WI with Summer, Fall, Winter modes and Ultra HD graphics.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
